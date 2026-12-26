@@ -23,7 +23,7 @@
     "@tiptap/pm": "^3.32.2",
     "@tiptap/starter-kit": "^3.32.2",
     "@tiptap/vue-3": "^3.32.2",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "vue": "^3.5.0"
   },
   "devDependencies": {
